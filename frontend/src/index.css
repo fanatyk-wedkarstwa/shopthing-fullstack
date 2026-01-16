@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --color-darkPurple: #181922;
@@ -6,11 +7,9 @@
   --color-iconBlue: #96cbed;
   --color-iconRed: #fab3b4;
   --color-cardBg: #1a202c;
+  --color-cardBgLight: rgb(228, 228, 228);
 }
 .navbarIcon {
-  /* bg-zinc-700 text-white p-2 px-3 flex items-center rounded-sm */
-  background-color: oklch(37% 0.013 285.805);
-  color: white;
   padding: 10px;
   display: flex;
   align-items: center;
@@ -22,10 +21,4 @@
   display: flex;
   align-items: center;
   border-radius: 0.25rem;
-}
-.formInputs {
-  border: 1px solid #444;
-  color: #777;
-  border-radius: 6px;
-  padding: 1%;
 }

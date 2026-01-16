@@ -1,4 +1,3 @@
-import React from 'react'
 import { FaRocket } from "react-icons/fa";
 import ProductContainer from './Components/ProductContainer';
 
